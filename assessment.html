@@ -1,0 +1,186 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="row justify-content-center animate-fade-in">
+    <div class="col-md-10">
+        <div class="card shadow border-0">
+            <div class="card-body p-5">
+                <div class="text-center mb-5">
+                    <h3 class="card-title fw-bold">Aptitude Assessment</h3>
+                    <p class="text-muted">Evaluate your logical, numerical, and analytical abilities (20 Marks - 1 mark per question)</p>
+                </div>
+                
+                <form method="POST">
+                    <!-- Logical Reasoning (7 Marks) -->
+                    <div class="mb-5">
+                        <div class="d-flex align-items-center mb-3">
+                            <span class="badge bg-primary me-2">Section 1</span>
+                            <h5 class="mb-0 fw-bold">Logical Reasoning</h5>
+                        </div>
+                        <div class="card bg-light border-0 p-4 mb-3">
+                            <label class="form-label mb-3 fw-medium">1. Complete the series: 2, 4, 8, 16, ?</label>
+                            <div class="d-flex gap-3">
+                                <div class="form-check"><input class="form-check-input" type="radio" name="q1" value="1" required><label class="form-check-label">32</label></div>
+                                <div class="form-check"><input class="form-check-input" type="radio" name="q1" value="0"><label class="form-check-label">24</label></div>
+                            </div>
+                        </div>
+                        <div class="card bg-light border-0 p-4 mb-3">
+                            <label class="form-label mb-3 fw-medium">2. If BOOK is 2151511, then PEN is?</label>
+                            <div class="d-flex gap-3">
+                                <div class="form-check"><input class="form-check-input" type="radio" name="q2" value="1" required><label class="form-check-label">16514</label></div>
+                                <div class="form-check"><input class="form-check-input" type="radio" name="q2" value="0"><label class="form-check-label">15614</label></div>
+                            </div>
+                        </div>
+                        <div class="card bg-light border-0 p-4 mb-3">
+                            <label class="form-label mb-3 fw-medium">3. Pointing to a man, a woman said, "He is the only son of my mother's mother." How is the woman related to the man?</label>
+                            <div class="d-flex gap-3">
+                                <div class="form-check"><input class="form-check-input" type="radio" name="q3" value="1" required><label class="form-check-label">Niece</label></div>
+                                <div class="form-check"><input class="form-check-input" type="radio" name="q3" value="0"><label class="form-check-label">Sister</label></div>
+                            </div>
+                        </div>
+                        <div class="card bg-light border-0 p-4 mb-3">
+                            <label class="form-label mb-3 fw-medium">4. Which number is the odd one out: 27, 64, 81, 125?</label>
+                            <div class="d-flex gap-3">
+                                <div class="form-check"><input class="form-check-input" type="radio" name="q4" value="1" required><label class="form-check-label">81 (it's not a cube)</label></div>
+                                <div class="form-check"><input class="form-check-input" type="radio" name="q4" value="0"><label class="form-check-label">64</label></div>
+                            </div>
+                        </div>
+                        <div class="card bg-light border-0 p-4 mb-3">
+                            <label class="form-label mb-3 fw-medium">5. If North-East becomes West and South-East becomes North, what will West become?</label>
+                            <div class="d-flex gap-3">
+                                <div class="form-check"><input class="form-check-input" type="radio" name="q5" value="1" required><label class="form-check-label">South-East</label></div>
+                                <div class="form-check"><input class="form-check-input" type="radio" name="q5" value="0"><label class="form-check-label">South-West</label></div>
+                            </div>
+                        </div>
+                        <div class="card bg-light border-0 p-4 mb-3">
+                            <label class="form-label mb-3 fw-medium">6. Find the next term: Z, X, V, T, R, ?</label>
+                            <div class="d-flex gap-3">
+                                <div class="form-check"><input class="form-check-input" type="radio" name="q6" value="1" required><label class="form-check-label">P</label></div>
+                                <div class="form-check"><input class="form-check-input" type="radio" name="q6" value="0"><label class="form-check-label">Q</label></div>
+                            </div>
+                        </div>
+                        <div class="card bg-light border-0 p-4 mb-3">
+                            <label class="form-label mb-3 fw-medium">7. If "A + B" means A is the brother of B, "A - B" means A is the sister of B, what does "P + R - S" mean?</label>
+                            <div class="d-flex gap-3">
+                                <div class="form-check"><input class="form-check-input" type="radio" name="q7" value="1" required><label class="form-check-label">P is brother of S</label></div>
+                                <div class="form-check"><input class="form-check-input" type="radio" name="q7" value="0"><label class="form-check-label">P is sister of S</label></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Numerical Ability (7 Marks) -->
+                    <div class="mb-5">
+                        <div class="d-flex align-items-center mb-3">
+                            <span class="badge bg-success me-2">Section 2</span>
+                            <h5 class="mb-0 fw-bold">Numerical Ability</h5>
+                        </div>
+                        <div class="card bg-light border-0 p-4 mb-3">
+                            <label class="form-label mb-3 fw-medium">8. What is 15% of 200?</label>
+                            <div class="d-flex gap-3">
+                                <div class="form-check"><input class="form-check-input" type="radio" name="q8" value="1" required><label class="form-check-label">30</label></div>
+                                <div class="form-check"><input class="form-check-input" type="radio" name="q8" value="0"><label class="form-check-label">25</label></div>
+                            </div>
+                        </div>
+                        <div class="card bg-light border-0 p-4 mb-3">
+                            <label class="form-label mb-3 fw-medium">9. A train travels at 60 km/h. How far does it go in 15 minutes?</label>
+                            <div class="d-flex gap-3">
+                                <div class="form-check"><input class="form-check-input" type="radio" name="q9" value="1" required><label class="form-check-label">15 km</label></div>
+                                <div class="form-check"><input class="form-check-input" type="radio" name="q9" value="0"><label class="form-check-label">10 km</label></div>
+                            </div>
+                        </div>
+                        <div class="card bg-light border-0 p-4 mb-3">
+                            <label class="form-label mb-3 fw-medium">10. The average of 10, 20, 30, 40, 50 is?</label>
+                            <div class="d-flex gap-3">
+                                <div class="form-check"><input class="form-check-input" type="radio" name="q10" value="1" required><label class="form-check-label">30</label></div>
+                                <div class="form-check"><input class="form-check-input" type="radio" name="q10" value="0"><label class="form-check-label">25</label></div>
+                            </div>
+                        </div>
+                        <div class="card bg-light border-0 p-4 mb-3">
+                            <label class="form-label mb-3 fw-medium">11. If 5 people can build a wall in 10 days, how many days will 10 people take?</label>
+                            <div class="d-flex gap-3">
+                                <div class="form-check"><input class="form-check-input" type="radio" name="q11" value="1" required><label class="form-check-label">5 days</label></div>
+                                <div class="form-check"><input class="form-check-input" type="radio" name="q11" value="0"><label class="form-check-label">20 days</label></div>
+                            </div>
+                        </div>
+                        <div class="card bg-light border-0 p-4 mb-3">
+                            <label class="form-label mb-3 fw-medium">12. Simplify: (2 + 3) * (5 - 2)</label>
+                            <div class="d-flex gap-3">
+                                <div class="form-check"><input class="form-check-input" type="radio" name="q12" value="1" required><label class="form-check-label">15</label></div>
+                                <div class="form-check"><input class="form-check-input" type="radio" name="q12" value="0"><label class="form-check-label">10</label></div>
+                            </div>
+                        </div>
+                        <div class="card bg-light border-0 p-4 mb-3">
+                            <label class="form-label mb-3 fw-medium">13. A shopkeeper sells a book for $120 making a 20% profit. What was the cost price?</label>
+                            <div class="d-flex gap-3">
+                                <div class="form-check"><input class="form-check-input" type="radio" name="q13" value="1" required><label class="form-check-label">$100</label></div>
+                                <div class="form-check"><input class="form-check-input" type="radio" name="q13" value="0"><label class="form-check-label">$90</label></div>
+                            </div>
+                        </div>
+                        <div class="card bg-light border-0 p-4 mb-3">
+                            <label class="form-label mb-3 fw-medium">14. What is the square root of 625?</label>
+                            <div class="d-flex gap-3">
+                                <div class="form-check"><input class="form-check-input" type="radio" name="q14" value="1" required><label class="form-check-label">25</label></div>
+                                <div class="form-check"><input class="form-check-input" type="radio" name="q14" value="0"><label class="form-check-label">15</label></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Analytical Skills (6 Marks) -->
+                    <div class="mb-5">
+                        <div class="d-flex align-items-center mb-3">
+                            <span class="badge bg-warning text-dark me-2">Section 3</span>
+                            <h5 class="mb-0 fw-bold">Analytical Skills</h5>
+                        </div>
+                        <div class="card bg-light border-0 p-4 mb-3">
+                            <label class="form-label mb-3 fw-medium">15. Find the odd one out: Desktop, Printer, Scanner, Mouse?</label>
+                            <div class="d-flex gap-3">
+                                <div class="form-check"><input class="form-check-input" type="radio" name="q15" value="1" required><label class="form-check-label">Desktop (it's the main system)</label></div>
+                                <div class="form-check"><input class="form-check-input" type="radio" name="q15" value="0"><label class="form-check-label">Mouse</label></div>
+                            </div>
+                        </div>
+                        <div class="card bg-light border-0 p-4 mb-3">
+                            <label class="form-label mb-3 fw-medium">16. If "all humans are mortal" and "Socrates is human", then?</label>
+                            <div class="d-flex gap-3">
+                                <div class="form-check"><input class="form-check-input" type="radio" name="q16" value="1" required><label class="form-check-label">Socrates is mortal</label></div>
+                                <div class="form-check"><input class="form-check-input" type="radio" name="q16" value="0"><label class="form-check-label">Socrates is immortal</label></div>
+                            </div>
+                        </div>
+                        <div class="card bg-light border-0 p-4 mb-3">
+                            <label class="form-label mb-3 fw-medium">17. Which of the following is used to measure humidity?</label>
+                            <div class="d-flex gap-3">
+                                <div class="form-check"><input class="form-check-input" type="radio" name="q17" value="1" required><label class="form-check-label">Hygrometer</label></div>
+                                <div class="form-check"><input class="form-check-input" type="radio" name="q17" value="0"><label class="form-check-label">Barometer</label></div>
+                            </div>
+                        </div>
+                        <div class="card bg-light border-0 p-4 mb-3">
+                            <label class="form-label mb-3 fw-medium">18. Identify the pattern: Circle is to Sphere as Square is to?</label>
+                            <div class="d-flex gap-3">
+                                <div class="form-check"><input class="form-check-input" type="radio" name="q18" value="1" required><label class="form-check-label">Cube</label></div>
+                                <div class="form-check"><input class="form-check-input" type="radio" name="q18" value="0"><label class="form-check-label">Pyramid</label></div>
+                            </div>
+                        </div>
+                        <div class="card bg-light border-0 p-4 mb-3">
+                            <label class="form-label mb-3 fw-medium">19. Which of these is NOT a primary color?</label>
+                            <div class="d-flex gap-3">
+                                <div class="form-check"><input class="form-check-input" type="radio" name="q19" value="1" required><label class="form-check-label">Green</label></div>
+                                <div class="form-check"><input class="form-check-input" type="radio" name="q19" value="0"><label class="form-check-label">Blue</label></div>
+                            </div>
+                        </div>
+                        <div class="card bg-light border-0 p-4 mb-3">
+                            <label class="form-label mb-3 fw-medium">20. Choose the word that best completes the analogy: Ocean is to Water as Desert is to?</label>
+                            <div class="d-flex gap-3">
+                                <div class="form-check"><input class="form-check-input" type="radio" name="q20" value="1" required><label class="form-check-label">Sand</label></div>
+                                <div class="form-check"><input class="form-check-input" type="radio" name="q20" value="0"><label class="form-check-label">Cactus</label></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="text-center">
+                        <button type="submit" class="btn btn-primary btn-lg px-5 shadow">Submit Assessment <i class="fas fa-paper-plane ms-2"></i></button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,55 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="hero-section rounded-5 overflow-hidden mb-5 animate-fade-in">
+    <div class="row align-items-center g-5 px-4 px-lg-5">
+        <div class="col-lg-6">
+            <h1 class="hero-title">Find Your Perfect <span class="text-primary">Career Path</span></h1>
+            <p class="lead text-muted mb-4">Empowering 10th and 12th standard students with AI-driven insights to make the most important decision of their academic journey.</p>
+            <div class="d-grid d-md-flex justify-content-md-start gap-3">
+                <a href="{{ url_for('register') }}" class="btn btn-primary btn-lg px-4">Get Started <i class="fas fa-arrow-right ms-2"></i></a>
+                <a href="{{ url_for('login') }}" class="btn btn-outline-secondary btn-lg px-4">Log In</a>
+            </div>
+        </div>
+        <div class="col-lg-6 text-center">
+            <img src="https://img.freepik.com/free-vector/choice-worker-concept-illustration_114360-1087.jpg" alt="Career Choice" class="img-fluid rounded-4 shadow-lg">
+        </div>
+    </div>
+</div>
+
+<div class="row g-4 mt-5">
+    <div class="col-md-4">
+        <div class="card h-100 p-4">
+            <div class="card-body">
+                <div class="feature-icon bg-primary bg-gradient text-white rounded-3 mb-4 d-inline-flex align-items-center justify-content-center" style="width: 60px; height: 60px; font-size: 1.5rem;">
+                    <i class="fas fa-book"></i>
+                </div>
+                <h3 class="h4 card-title">Academic Analysis</h3>
+                <p class="text-muted">We give 70% weightage to your core subject marks to understand your academic strengths and potential.</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card h-100 p-4">
+            <div class="card-body">
+                <div class="feature-icon bg-success bg-gradient text-white rounded-3 mb-4 d-inline-flex align-items-center justify-content-center" style="width: 60px; height: 60px; font-size: 1.5rem;">
+                    <i class="fas fa-brain"></i>
+                </div>
+                <h3 class="h4 card-title">Aptitude Test</h3>
+                <p class="text-muted">A structured 30-mark assessment (30% weightage) evaluating logical, numerical, and analytical skills.</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card h-100 p-4">
+            <div class="card-body">
+                <div class="feature-icon bg-warning bg-gradient text-white rounded-3 mb-4 d-inline-flex align-items-center justify-content-center" style="width: 60px; height: 60px; font-size: 1.5rem;">
+                    <i class="fas fa-lightbulb"></i>
+                </div>
+                <h3 class="h4 card-title">Smart Guidance</h3>
+                <p class="text-muted">Get data-driven recommendations for higher education courses that align with your unique profile.</p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

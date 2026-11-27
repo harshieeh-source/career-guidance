@@ -1,0 +1,104 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="row justify-content-center animate-fade-in">
+    <div class="col-md-8">
+        <div class="card shadow border-0">
+            <div class="card-body p-5">
+                <h3 class="card-title text-center fw-bold mb-4">Enter Academic Marks</h3>
+                <p class="text-muted text-center mb-5">Please enter your marks for the subjects you studied in your last class.</p>
+                
+                <form method="POST">
+                    {% if user.student_type == '10th' %}
+                        <div class="row g-4 mb-4">
+                            <div class="col-md-6">
+                                <label for="math" class="form-label">Mathematics</label>
+                                <input type="number" name="math" class="form-control" id="math" min="0" max="100" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="science" class="form-label">Science</label>
+                                <input type="number" name="science" class="form-control" id="science" min="0" max="100" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="english" class="form-label">English</label>
+                                <input type="number" name="english" class="form-control" id="english" min="0" max="100" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="social" class="form-label">Social Studies</label>
+                                <input type="number" name="social" class="form-control" id="social" min="0" max="100" required>
+                            </div>
+                        </div>
+                    {% elif user.student_type == '12th' %}
+                        {% if user.stream == 'Computer Science' %}
+                            <div class="row g-4 mb-4">
+                                <div class="col-md-6">
+                                    <label for="math" class="form-label">Mathematics</label>
+                                    <input type="number" name="math" class="form-control" id="math" min="0" max="100" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="computer_science" class="form-label">Computer Science</label>
+                                    <input type="number" name="computer_science" class="form-control" id="computer_science" min="0" max="100" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="chemistry" class="form-label">Chemistry</label>
+                                    <input type="number" name="chemistry" class="form-control" id="chemistry" min="0" max="100" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="physics" class="form-label">Physics</label>
+                                    <input type="number" name="physics" class="form-control" id="physics" min="0" max="100" required>
+                                </div>
+                            </div>
+                        {% elif user.stream == 'Biology' %}
+                            <div class="row g-4 mb-4">
+                                <div class="col-md-6">
+                                    <label for="math" class="form-label">Mathematics</label>
+                                    <input type="number" name="math" class="form-control" id="math" min="0" max="100" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="bio_botany" class="form-label">Bio Botany</label>
+                                    <input type="number" name="bio_botany" class="form-control" id="bio_botany" min="0" max="100" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="zoology" class="form-label">Zoology</label>
+                                    <input type="number" name="zoology" class="form-control" id="zoology" min="0" max="100" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="chemistry" class="form-label">Chemistry</label>
+                                    <input type="number" name="chemistry" class="form-control" id="chemistry" min="0" max="100" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="physics" class="form-label">Physics</label>
+                                    <input type="number" name="physics" class="form-control" id="physics" min="0" max="100" required>
+                                </div>
+                            </div>
+                        {% elif user.stream == 'Arts' %}
+                            <div class="row g-4 mb-4">
+                                <div class="col-md-6">
+                                    <label for="economics" class="form-label">Economics</label>
+                                    <input type="number" name="economics" class="form-control" id="economics" min="0" max="100" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="commerce" class="form-label">Commerce</label>
+                                    <input type="number" name="commerce" class="form-control" id="commerce" min="0" max="100" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="computer_application" class="form-label">Computer Application</label>
+                                    <input type="number" name="computer_application" class="form-control" id="computer_application" min="0" max="100" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="accounts" class="form-label">Accounts</label>
+                                    <input type="number" name="accounts" class="form-control" id="accounts" min="0" max="100" required>
+                                </div>
+                            </div>
+                        {% endif %}
+                    {% endif %}
+                    
+                    <div class="text-center mt-4">
+                        <button type="submit" class="btn btn-primary btn-lg w-100 shadow">Submit Marks & Proceed</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
